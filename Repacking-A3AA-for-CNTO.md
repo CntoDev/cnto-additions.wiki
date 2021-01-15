@@ -1,4 +1,4 @@
-CNTO repo maintainer needs to follow these steps to adapt and repack A3AA for CNTO:
+CNTO Arma3Sync repo maintainer needs to follow these steps to adapt and repack A3AA for CNTO:
 
 1. Go into the addons folder
 1. Remove ai.pbo
