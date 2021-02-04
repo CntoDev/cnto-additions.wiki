@@ -1,7 +1,6 @@
 CNTO Arma3Sync repo maintainer needs to follow these steps to adapt and repack A3AA for CNTO:
 
 1. Go into the addons folder
-1. Remove ai.pbo
 1. Unpack misc_tiny_configs.pbo using PBO Manager
 1. Go into the misc_tiny_configs folder, remove the sight_alignment folder, go back one level
 1. Remove (original) misc_tiny_configs.pbo, pack the misc_tiny_configs folder using PBO Manager, remove the folder
